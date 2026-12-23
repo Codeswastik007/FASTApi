@@ -1,0 +1,43 @@
+???....DOCKER....??? 
+Docker is a platform designed tohelp developers build share and run container appliactions
+
+1....Consistency--->application often behave differently in different environments,dependencies and configuration
+2....ISOLATION----->Running multiple applications on the same host can lead to conflicts such as dependency clashes or resources contention
+3....SCALABILITY--->Scaling appliactions to handle increased load can be challenging requiring manual intervention
+
+
+//--DOCKER ENGINE-->is the core component of docker platform,responsible for creating,running and managing Docker container. It serves as runtime 
+                that powers Docker's containerization capabilities.
+
+Docker Daemon...is the background service running on host machine. It manages Docker objects such as images,networks n volumes
+Docker CLI......The docker command line interface is tool that users to intercat with docker daemon
+REST Api........allows comm. between above two.
+
+//--Docker Images-->is a lightweight, stand alone and executable software package that includes everything needed to run a piece of software,
+                    such as code,runtime,libararies.
+
+Base Images.....The starting point for bulding an image. It could be minimanl OS image like  alpine, fullfledge OS like UBUNTU
+Appl. Code......The actual code and files necessary for pplication to run
+Dependencies....Libraries,frameworks and packages required
+Metadata........Information about images,envronment variables
+
+           Creation->storage->distribution->Execution
+
+//--Docler file---> is afile that contains a series of instructtion used to buld a Docker image . Each instruction in Docker File create 
+                    a layer in image, allowing for efficient image creation and reuse of layers.
+
+Base Image(FROM)..starting point for image,which could be a minimum operating system.
+
+//--Docker Container-->is a lightweight portable and isolated environment that encapsulates an application n its dependencies allowing it
+                       to run across different environments.
+
+//--Registry----->is a service thats stores and distributes Docker images.It acts a s repo where users can merge,pull,push diff images.
+
+Repositries...is a collection of related Docker images,typically different version of same application.
+tags..........are used to version images with a repositry
+
+1-DockerHUB  2-Private reg. 3-Thirdparty reg.
+
+
+
+
